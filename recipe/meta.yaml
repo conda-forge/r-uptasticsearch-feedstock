@@ -3,7 +3,7 @@
 
 package:
   name: r-uptasticsearch
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aa9d728060685cc4093ebaec70ee29e633af64894385ada126840264fc9779a3
 
 build:
-  number: 1
+  number: 2
   noarch: generic
 
   rpaths:
